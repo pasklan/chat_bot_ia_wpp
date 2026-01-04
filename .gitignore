@@ -1,0 +1,112 @@
+# Ambiente Virtual Python
+venv/
+ENV/
+env/
+.venv
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Variáveis de Ambiente
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Dados e Cache
+*.db
+*.sqlite
+*.sqlite3
+*.cache/
+.cache/
+vectorstore_data/
+rag_files/logs/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+.tmp/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Evolution API
+evolution_data/
+evolution.db
+evolution*.json
+
+# Dependências instaladas
+node_modules/
+
+# Arquivos do sistema
+.vscode/settings.json
+.vscode/extensions.json
+
+# Relatórios e Testes
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Arquivos pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Celery
+celerybeat-schedule
+
+# SageMath parsed files
+.sage.py
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Arquivos específicos da aplicação
+uploads/
+downloads/
+temp_files/
+processed_files/
+
+# API Keys e Secrets
+secrets.json
+credentials.json
+*.key
+*.pem
+
+# Arquivos de configuração local
+config.local.py
+config.local.yaml
+
+rag_files
+vectorstore_data
